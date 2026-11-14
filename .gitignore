@@ -15,3 +15,5 @@ work/
 logs/
 results/
 slurm/*.out
+*.db
+not-loaded/
